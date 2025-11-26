@@ -89,23 +89,3 @@ You can run experiments on the Sinusoid dataset using the provided python notebo
 This script might or might not suitable with your use case so please modify each method script to cater your needs.
 
 ---
-## Future Work
-
-- Support for additional datasets and tasks.
-- Benchmarking against state-of-the-art algorithms.
-
----
-
-## References
-
-1. Finn, Chelsea, et al. *Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks*. (2017)  
-   [Read Paper](https://arxiv.org/pdf/1703.03400)
-
-2. Nichol, Alex, and John Schulman. *Reptile: A Scalable Metalearning Algorithm*. (2018)  
-   [Read Paper](https://arxiv.org/pdf/1803.02999)
-
-3. Park, Eunbyung, et al. *Meta-Curvature*. (2019)  
-   [Read Paper](https://arxiv.org/pdf/2002.09789)
-
-4. Antoniou, Antreas, et al. *How To Train Your MAML*. (2019)  
-   [Read Paper](https://arxiv.org/pdf/1810.09502)
